@@ -29,8 +29,5 @@ public class HealthMessage : MonoBehaviour
         halfHealthUI.SetActive(true);
         yield return new WaitForSeconds(3f);
         halfHealthUI.SetActive(false);
-        playerHealth.healthText.text = "Health: 0";
-        player.SetActive(false);
-        yield return new WaitForSeconds(3f);
     }
 }
